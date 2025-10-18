@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IDESourceControlProjectFavoriteDictionaryKey</key>
+	<false/>
+	<key>IDESourceControlProjectIdentifier</key>
+	<string>9074017B-6E50-4D18-9F54-F110B32A51CA</string>
+	<key>IDESourceControlProjectName</key>
+	<string>List</string>
+	<key>IDESourceControlProjectOriginsDictionary</key>
+	<dict>
+		<key>EC63ED45-FCB6-4D00-8AEA-02CACD72AEBA</key>
+		<string>file:///Volumes/OLIVE/HeliumApps/Repo</string>
+	</dict>
+	<key>IDESourceControlProjectPath</key>
+	<string>trunk/products/List and Notes/XCode Project/List/List.xcodeproj/project.xcworkspace</string>
+	<key>IDESourceControlProjectRelativeInstallPathDictionary</key>
+	<dict>
+		<key>EC63ED45-FCB6-4D00-8AEA-02CACD72AEBA</key>
+		<string>../../../../../../..</string>
+	</dict>
+	<key>IDESourceControlProjectRepositoryRootDictionary</key>
+	<dict>
+		<key>EC63ED45-FCB6-4D00-8AEA-02CACD72AEBA</key>
+		<string>file:///Volumes/OLIVE/HeliumApps/Repo</string>
+	</dict>
+	<key>IDESourceControlProjectURL</key>
+	<string>file:///Volumes/OLIVE/HeliumApps/Repo/trunk/products/List%20and%20Notes/XCode%20Project/List/List.xcodeproj</string>
+	<key>IDESourceControlProjectVersion</key>
+	<integer>110</integer>
+	<key>IDESourceControlProjectWCCIdentifier</key>
+	<string>EC63ED45-FCB6-4D00-8AEA-02CACD72AEBA</string>
+	<key>IDESourceControlProjectWCConfigurations</key>
+	<array>
+		<dict>
+			<key>IDESourceControlRepositoryExtensionIdentifierKey</key>
+			<string>public.vcs.subversion</string>
+			<key>IDESourceControlRepositoryTrunkRelativeLocationKey</key>
+			<string>trunk</string>
+			<key>IDESourceControlWCCIdentifierKey</key>
+			<string>EC63ED45-FCB6-4D00-8AEA-02CACD72AEBA</string>
+			<key>IDESourceControlWCCName</key>
+			<string>Repo</string>
+		</dict>
+	</array>
+</dict>
+</plist>
